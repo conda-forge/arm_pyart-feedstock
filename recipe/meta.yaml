@@ -1,6 +1,6 @@
 {% set name = "arm_pyart" %}
-{% set version = "2.3.0" %}
-{% set sha256 = "413b522005f64c10aacef388a7ba68789d245c524df8fa0bb676d96605b6dc7c" %}
+{% set version = "2.4.2" %}
+{% set sha256 = "2f5c8216d8ca67ba6c8d21aabfa47fcaa0f43ea5369b1a0da72f6e1ef69971cc" %}
 
 package:
   name: {{ name|lower }}
@@ -12,7 +12,7 @@ source:
   sha256: {{ sha256 }}
 
 build:
-  number: 1
+  number: 0
   skip: true  # [py<312]
   script:
     - export RSL_PATH=$PREFIX    # [not win]
